@@ -1,1 +1,11 @@
-{"cleanUrls": true}
+{
+  "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "www.tcdoom.com" }],
+      "destination": "https://tcdoom.com/:path*",
+      "permanent": true
+    }
+  ]
+}
